@@ -1,0 +1,16 @@
+# الاعتماديات
+node_modules/
+
+# مخرجات البناء
+dist/
+.vite/
+
+# ملفات النظام والمحررات
+.DS_Store
+*.local
+.idea/
+.vscode/*
+
+# السجلات والتغطية
+*.log
+coverage/
